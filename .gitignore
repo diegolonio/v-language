@@ -1,0 +1,8 @@
+vectores
+*.o
+
+vectores.tab.c
+vectores.tab.h
+
+.DS_Store
+.vscode
